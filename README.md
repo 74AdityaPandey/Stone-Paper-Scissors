@@ -1,5 +1,7 @@
 # Stone-Paper-Scissors
 
+https://74adityapandey.github.io/Stone-Paper-Scissors/
+
 A Stone Paper Scissors game built with HTML, CSS and JavaScript. You play against the computer.
 
 ![Screenshot](screenshot.png)
