@@ -68,3 +68,17 @@ img{
     padding: 1rem;
     border-radius:  1rem;
 }
+
+button{
+    margin-top: 45px;
+    background-color: navy;
+    color: #fff;
+    height: 3.0rem;
+    width: 9rem;
+    border-radius: 23px;
+    font-size: 20px;
+}
+
+#reset-game:hover{
+    cursor: pointer;
+}
